@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-26",
+ "bijgewerkt": "2026-11-27",
  "apps": [
   {
    "repo": "DraveRadioTV",
@@ -445,12 +445,23 @@
    "repo": "DraveSpellenkast",
    "naam": "DraveSpellenkast",
    "cat": "Games",
-   "beschr": "18 spellen in één kast: het kaartspel DraveMagie, dammen, schaken met 10 lessen, Lingo, pesten, ganzenbord, domino, reversi, memory, galgje, sudoku, puzzels, zeeslag, topografie en meer. Tegen de computer of online tegen elkaar, ieder op zijn eigen pc.",
-   "versie": "0.18.1",
-   "zip": "https://github.com/mbrv4ever/DraveSpellenkast/releases/download/v0.18.1/DraveSpellenkast-0.18.1-windows.zip",
+   "beschr": "19 spellen in één kast: het kaartspel DraveMagie, het fietsspel DraveBezorger, dammen, schaken met 10 lessen, Lingo, pesten, ganzenbord, domino, reversi, memory, galgje, sudoku, puzzels, zeeslag, topografie en meer. Tegen de computer of online tegen elkaar, ieder op zijn eigen pc.",
+   "versie": "0.19.0",
+   "zip": "https://github.com/mbrv4ever/DraveSpellenkast/releases/download/v0.19.0/DraveSpellenkast-0.19.0-windows.zip",
    "mb": 33,
    "img": "https://dravenlock.nl/img/apps/DraveSpellenkast.jpg",
    "github": "https://github.com/mbrv4ever/DraveSpellenkast"
+  },
+  {
+   "repo": "DraveBezorger",
+   "naam": "DraveBezorger",
+   "cat": "Games",
+   "beschr": "Fiets door de straat en bezorg de krant, schuin in beeld zoals vroeger op de C64. Een week lang, met honden, maaiers, skaters en een oefenparcours. Pijltjes en spatie, geen muis nodig.",
+   "versie": "0.1.0",
+   "zip": "https://github.com/mbrv4ever/DraveBezorger/releases/download/v0.1.0/DraveBezorger-0.1.0-windows.zip",
+   "mb": 28,
+   "img": "https://dravenlock.nl/img/apps/DraveBezorger.jpg",
+   "github": "https://github.com/mbrv4ever/DraveBezorger"
   },
   {
    "repo": "DraveSheet",
