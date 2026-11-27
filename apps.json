@@ -445,9 +445,9 @@
    "repo": "DraveSpellenkast",
    "naam": "DraveSpellenkast",
    "cat": "Games",
-   "beschr": "17 spellen in één kast: dammen, schaken met 10 lessen, Lingo, pesten, ganzenbord, domino, reversi, memory, galgje, sudoku, puzzels, zeeslag, topografie en meer. Tegen de computer of online tegen elkaar, ieder op zijn eigen pc.",
-   "versie": "0.17.0",
-   "zip": "https://github.com/mbrv4ever/DraveSpellenkast/releases/download/v0.17.0/DraveSpellenkast-0.17.0-windows.zip",
+   "beschr": "18 spellen in één kast: het kaartspel DraveDuel, dammen, schaken met 10 lessen, Lingo, pesten, ganzenbord, domino, reversi, memory, galgje, sudoku, puzzels, zeeslag, topografie en meer. Tegen de computer of online tegen elkaar, ieder op zijn eigen pc.",
+   "versie": "0.18.0",
+   "zip": "https://github.com/mbrv4ever/DraveSpellenkast/releases/download/v0.18.0/DraveSpellenkast-0.18.0-windows.zip",
    "mb": 33,
    "img": "https://dravenlock.nl/img/apps/DraveSpellenkast.jpg",
    "github": "https://github.com/mbrv4ever/DraveSpellenkast"
