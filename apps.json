@@ -643,9 +643,9 @@
    "repo": "DraveGuard",
    "naam": "DraveGuard",
    "cat": "Systeem en beveiliging",
-   "beschr": "Beveiliging en onderhoud voor je pc - en je Android-telefoon: virussen en rommel opruimen, totaal onderhoud, DraveCare voor je telefoon, en nieuw: de Wachter, die ziet of Windows na een update stiekem reclame, tips of Copilot weer heeft aangezet.",
-   "versie": "1.3.0",
-   "zip": "https://github.com/mbrv4ever/DraveGuard/releases/download/v1.3.0/DraveGuard-1.3.0-Windows.zip",
+   "beschr": "Beveiliging en onderhoud voor je pc - en je Android-telefoon: virussen en rommel opruimen, totaal onderhoud, DraveCare voor je telefoon, en nieuw: de Wachter, die ziet of Windows na een update stiekem reclame, tips of Copilot weer heeft aangezet. Heeft een apparaat een fout, dan vertelt hij nu ook wat de foutcode betekent.",
+   "versie": "1.3.1",
+   "zip": "https://github.com/mbrv4ever/DraveGuard/releases/download/v1.3.1/DraveGuard-1.3.1-Windows.zip",
    "mb": 222,
    "img": "https://dravenlock.nl/img/apps/DraveGuard.jpg",
    "github": "https://github.com/mbrv4ever/DraveGuard"
