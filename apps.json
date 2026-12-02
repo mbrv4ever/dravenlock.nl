@@ -754,8 +754,8 @@
    "naam": "DraveNotitie",
    "cat": "Tools en kantoor",
    "beschr": "Plakbriefje voor je bureaublad met een lijstje om af te vinken. Groot en duidelijk rechtsboven in de hoek: typ en druk op Enter, klik om af te vinken, wis wat klaar is. Even uit beeld? Dan gaat het naar het systeemvak bij de klok. Bewaart alles zelf, kan met Windows mee starten. Niets installeren.",
-   "versie": "1.1",
-   "zip": "https://github.com/mbrv4ever/DraveNotitie/releases/download/v1.1.0/DraveNotitie-1.1.0-windows.zip",
+   "versie": "1.1.1",
+   "zip": "https://github.com/mbrv4ever/DraveNotitie/releases/download/v1.1.1/DraveNotitie-1.1.1-windows.zip",
    "mb": 2,
    "img": "https://dravenlock.nl/img/apps/DraveNotitie.jpg",
    "github": "https://github.com/mbrv4ever/DraveNotitie"
