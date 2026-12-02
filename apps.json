@@ -644,8 +644,8 @@
    "naam": "DraveGuard",
    "cat": "Systeem en beveiliging",
    "beschr": "Beveiliging, opschonen en onderhoud voor je pc - en je Android-telefoon. Versie 2.0 is helemaal opnieuw gemaakt in Rust: snel, licht (7 MB in plaats van 222 MB) en niets installeren. Virusscan met quarantaine, rommel opruimen, systeem en drivers, de Wachter (realtime, gepland en privacy), totaal onderhoud en DraveCare voor je telefoon.",
-   "versie": "2.0",
-   "zip": "https://github.com/mbrv4ever/DraveGuard/releases/download/v2.0.0/DraveGuard-2.0.0-windows.zip",
+   "versie": "2.0.1",
+   "zip": "https://github.com/mbrv4ever/DraveGuard/releases/download/v2.0.1/DraveGuard-2.0.1-windows.zip",
    "mb": 7,
    "img": "https://dravenlock.nl/img/apps/DraveGuard.jpg",
    "github": "https://github.com/mbrv4ever/DraveGuard"
