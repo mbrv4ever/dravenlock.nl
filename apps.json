@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02",
+ "bijgewerkt": "2026-12-07",
  "apps": [
   {
    "repo": "DraveRadioTV",
@@ -633,11 +633,22 @@
    "naam": "DraveSchrijf",
    "cat": "Tools en kantoor",
    "beschr": "Rustig schrijven aan je boek, met inspreken en voorlezen.",
-   "versie": "1.0.5",
-   "zip": "https://github.com/mbrv4ever/DraveSchrijf/releases/download/v1.0.5/DraveSchrijf-1.0.5-Windows.zip",
-   "mb": 123,
+   "versie": "1.0.6",
+   "zip": "https://github.com/mbrv4ever/DraveSchrijf/releases/download/v1.0.6/DraveSchrijf-1.0.6-Windows.zip",
+   "mb": 125,
    "img": "https://dravenlock.nl/img/apps/DraveSchrijf.jpg",
    "github": "https://github.com/mbrv4ever/DraveSchrijf"
+  },
+  {
+   "repo": "DraveSplitser",
+   "naam": "DraveSplitser",
+   "cat": "Media en creatief",
+   "beschr": "Haal een liedje uit elkaar: de zang, de drums, de bas en de rest. Maak je eigen karaoke-versie zonder zang, luister naar de instrumenten los, of houd alleen een schone stem over. Sleep een liedje erin, kies en klik op Start. Werkt helemaal offline, het model zit erin. Het best met moderne liedjes met een duidelijke zanger.",
+   "versie": "1.0.0",
+   "zip": "https://github.com/mbrv4ever/DraveSplitser/releases/download/v1.0.0/DraveSplitser-1.0.0-windows.zip",
+   "mb": 278,
+   "img": "https://dravenlock.nl/img/apps/DraveSplitser.jpg",
+   "github": "https://github.com/mbrv4ever/DraveSplitser"
   },
   {
    "repo": "DraveGuard",
