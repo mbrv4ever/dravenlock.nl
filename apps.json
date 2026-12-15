@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-09",
+  "bijgewerkt": "2026-12-15",
   "apps": [
     {
       "repo": "DraveRadioTV",
@@ -759,6 +759,17 @@
       "mb": 3,
       "img": "https://dravenlock.nl/img/apps/DraveVerkenner.jpg",
       "github": "https://github.com/mbrv4ever/DraveVerkenner"
+    },
+    {
+      "repo": "DraveDownload",
+      "naam": "DraveDownload",
+      "cat": "Tools en kantoor",
+      "beschr": "Eerlijke downloadmanager: link of torrent plakken, pauze en verder, snelheidsknop, virustest na elke download en Leon die vertelt hoe het ging. Niets installeren.",
+      "versie": "0.2.1",
+      "zip": "https://github.com/mbrv4ever/DraveDownload/releases/download/v0.2.1/DraveDownload-0.2.1-windows.zip",
+      "mb": 50,
+      "img": "https://dravenlock.nl/img/apps/DraveDownload.jpg",
+      "github": "https://github.com/mbrv4ever/DraveDownload"
     },
     {
       "repo": "DraveNotitie",
