@@ -225,11 +225,11 @@
       "repo": "DraveLink",
       "naam": "DraveLink",
       "cat": "Tools en kantoor",
-      "beschr": "Chat en bestanden delen op je eigen netwerk (LAN) - zonder internet, zonder cloud. Onderdeel van de Dravenlock-reeks.",
-      "versie": "0.6.1",
-      "zip": "https://github.com/mbrv4ever/DraveLink/releases/download/v0.6.1/DraveLink-0.6.1-Windows.zip",
-      "mb": 35,
-      "img": "https://dravenlock.nl/video/DraveLink.jpg",
+      "beschr": "Chatten en bestanden delen op je eigen netwerk - zonder internet, zonder cloud. Supersnel en klein (Rust). Werkt ook als er een router achter je modem zit, en via Tailscale.",
+      "versie": "1.1",
+      "zip": "https://github.com/mbrv4ever/DraveLink/releases/download/v1.1.0/DraveLink-1.1.0-Windows.zip",
+      "mb": 3,
+      "img": "https://dravenlock.nl/img/apps/DraveLink.jpg",
       "github": "https://github.com/mbrv4ever/DraveLink"
     },
     {
