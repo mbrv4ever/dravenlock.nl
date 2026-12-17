@@ -214,11 +214,11 @@
       "repo": "DraveEdit",
       "naam": "DraveEdit",
       "cat": "Tools en kantoor",
-      "beschr": "WYSIWYG HTML5-editor: bouw een webpagina door widgets te slepen, met live voorbeeld en export naar gewone HTML of een installeerbare PWA. Alles draait lokaal; de editor zit in dit pakket.",
-      "versie": "0.21.1",
-      "zip": "https://github.com/mbrv4ever/DraveEdit/releases/download/v0.21.1/DraveEdit-0.21.1-Windows.zip",
-      "mb": 197,
-      "img": "https://dravenlock.nl/video/DraveEdit.jpg",
+      "beschr": "Website-bouwer zonder code: sleep blokjes naar je pagina, met live voorbeeld en export naar HTML, website-zip of een installeerbare PWA. Nu in Rust: klein (1 MB) en start in minder dan een seconde.",
+      "versie": "1.0",
+      "zip": "https://github.com/mbrv4ever/DraveEdit/releases/download/v1.0.0/DraveEdit-1.0.0-Windows.zip",
+      "mb": 1,
+      "img": "https://dravenlock.nl/img/apps/DraveEdit.jpg",
       "github": "https://github.com/mbrv4ever/DraveEdit"
     },
     {
