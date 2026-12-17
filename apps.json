@@ -2,6 +2,17 @@
   "bijgewerkt": "2026-12-17",
   "apps": [
     {
+      "repo": "DraveKerkklok",
+      "naam": "DraveKerkklok",
+      "cat": "Tools en kantoor",
+      "beschr": "Een torenklok voor je computer die slaat zoals de kerk: 1 slag op het kwartier, 2 op het halfuur en op het hele uur het aantal uren. Alleen overdag, met volume en proefslagen. Het klokgeluid maakt de app zelf.",
+      "versie": "1.0",
+      "zip": "https://github.com/mbrv4ever/DraveKerkklok/releases/download/v1.0.0/DraveKerkklok-1.0.0-Windows.zip",
+      "mb": 1,
+      "img": "https://dravenlock.nl/img/apps/DraveKerkklok.jpg",
+      "github": "https://github.com/mbrv4ever/DraveKerkklok"
+    },
+    {
       "repo": "DraveKaart",
       "naam": "DraveKaart",
       "cat": "Media en creatief",
