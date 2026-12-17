@@ -401,9 +401,9 @@
       "repo": "DraveForms",
       "naam": "DraveForms",
       "cat": "Tools en kantoor",
-      "beschr": "PDF-formulieren invullen, ook die voor Adobe gemaakt zijn. Plus tekst, markeren, tekenen en afbeeldingen toevoegen. Lokaal en offline.",
-      "versie": "1.0.0",
-      "zip": "https://github.com/mbrv4ever/DraveForms/releases/download/v1.0.0/DraveForms-1.0.0-Windows.zip",
+      "beschr": "PDF-formulieren invullen, ook die voor Adobe gemaakt zijn. Plus tekst, markeren, tekenen en afbeeldingen toevoegen, en afdrukken. Lokaal en offline.",
+      "versie": "1.0.1",
+      "zip": "https://github.com/mbrv4ever/DraveForms/releases/download/v1.0.1/DraveForms-1.0.1-Windows.zip",
       "mb": 2,
       "img": "https://dravenlock.nl/img/apps/DraveForms.jpg",
       "github": "https://github.com/mbrv4ever/DraveForms"
